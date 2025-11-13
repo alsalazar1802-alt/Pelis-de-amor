@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>500 días con ella</title>
+  <style>
+
+    body {
+      margin: 0;
+      font-family: "Arial", sans-serif;
+      background: pink;
+      color: var(--text);
+      padding: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+    }
+
+    .movie-card {
+      display: flex;
+      flex-direction: row;
+      gap: 24px;
+      align-items: flex-start;
+      background: rgba(255, 255, 255, 0.6);
+      backdrop-filter: blur(6px);
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+      padding: 20px;
+      max-width: 1000px;
+      width: 100%;
+    }
+
+    .poster {
+      flex: 0 0 320px;
+      max-width: 40%;
+    }
+
+    .poster img {
+      width: 100%;
+      border-radius: 14px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+      object-fit: cover;
+    }
+
+    .details {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .title {
+      font-size: 28px;
+      font-weight: 700;
+      color: #a12d2d;
+      margin: 0;
+    }
+
+    .meta {
+      display: flex;
+      gap: 14px;
+      font-size: 14px;
+      color: #6b3a3a;
+      font-weight: 600;
+    }
+
+    .synopsis {
+      font-size: 15px;
+      line-height: 1.5;
+      color: black;
+    }
+
+    .actions {
+      margin-top: auto;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 10px 16px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    .btn-trailer {
+      background: transparent;
+      color: black;
+      border: 2px solid #a12d2d;
+    }
+
+    .btn-watch {
+      background: transparent;
+      color: black;
+      border: 2px solid #a12d2d;
+    }
+
+    .btn-inicio {
+      background: transparent;
+      color: black;
+      border: 2px solid #a12d2d;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+    }
+
+    @media (max-width: 720px) {
+      body {
+        padding: 20px;
+      }
+      .movie-card {
+        flex-direction: column;
+        align-items: center;
+      }
+      .poster {
+        max-width: 100%;
+      }
+      .title {
+        font-size: 22px;
+      }
+    }
+
+    .estrellas {
+      direction: rtl;
+      display: inline-flex;
+      justify-content: flex-end;
+      width: 100%;
+    }
+
+    .estrellas input {
+      display: none;
+    }
+
+    .estrellas label {
+      font-size: 40px;
+      color: #ccc;
+      cursor: pointer;
+      transition: color 0.2s;
+    }
+
+    .estrellas label:hover,
+    .estrellas label:hover ~ label {
+      color: gold;
+    }
+
+    .estrellas input:checked ~ label {
+      color: gold;
+    }
+
+    .favorito {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 8px;
+      margin-left: 7px;
+    }
+
+    .corazon {
+      font-size: 26px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    .corazon:hover {
+      transform: scale(1.1);
+    }
+
+    .texto-fav {
+      font-size: 15px;
+      color: #a12d2d;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+
+  <article class="movie-card">
+    <div class="poster">
+      <img src="img/ddv.jpg" alt="500 días con ella — póster principal">
+    </div>
+
+    <div class="details">
+      <h2 class="title">500 días con ella</h2>
+
+      <div class="meta">
+        <span>2009</span>
+        <span>1h 35min</span>
+        <span>Comedia / Romance</span>
+      </div>
+
+      <p class="synopsis">
+        Narra la intensa historia de amor entre Babi, una chica de clase alta e inocente, y Hache (Hugo), un joven rebelde y violento que la introduce en su mundo de carreras de motos y peligro. A pesar de la fuerte atracción y pasión que sienten, su relación está llena de conflictos debido a sus mundos opuestos y la naturaleza impulsiva de Hache. La trama explora un viaje iniciático de amor y rebeldía que termina trágicamente, con la ruptura definitiva de la pareja, debido a la incapacidad de Hache de controlar su ira y las presiones sociales. Hache decide entonces mudarse a Londres, cerrando así este primer capítulo de la historia, que da pie a las continuaciones de la saga de Federico Moccia.
+      </p>
+
+      <div class="actions">
+        <a class="btn btn-trailer" href="https://www.youtube.com/watch?v=b-wEibP-xLE" target="_blank">Ver tráiler</a>
+        <a class="btn btn-watch" href="https://cuevana.biz/ver-pelicula/19913/500-dias-con-ella" target="_blank">Ver película</a>
+        <a class="btn btn-inicio" href="modernas.html">Volver</a>
+      </div>
+
+      <div class="estrellas">
+        <input type="radio" id="estrella5" name="valoracion" value="5">
+        <label for="estrella5">★</label>
+
+        <input type="radio" id="estrella4" name="valoracion" value="4">
+        <label for="estrella4">★</label>
+
+        <input type="radio" id="estrella3" name="valoracion" value="3">
+        <label for="estrella3">★</label>
+
+        <input type="radio" id="estrella2" name="valoracion" value="2">
+        <label for="estrella2">★</label>
+
+        <input type="radio" id="estrella1" name="valoracion" value="1">
+        <label for="estrella1">★</label>
+      </div>
+
+      <div class="favorito">
+        <span class="corazon"
+      data-nombre="500 dias con ella"
+      data-enlace="verano.html"
+      data-imagen="img/ddv.jpg"
+      onclick="toggleFavorito(this)">♡</span>
+        <span class="texto-fav">Agregar a mis favoritos</span>
+      </div>
+
+
+      <div class="botones">
+        <a class="btn btn-inicio" href="favoritos.html">Ir a Mis Favoritos</a>
+        <a class="btn btn-inicio" href="index.html">Volver al Inicio</a>
+      </div>
+    </div>
+    <script>
+      function toggleFavorito(elemento) {
+        const nombre = elemento.dataset.nombre;
+        const enlace = elemento.dataset.enlace;
+        const imagen = elemento.dataset.imagen;
+        const texto = elemento.nextElementSibling;
+
+        let favoritos = JSON.parse(localStorage.getItem('favoritos')) || [];
+        const index = favoritos.findIndex(f => f.nombre === nombre);
+
+        if (index === -1) {
+          favoritos.push({ nombre, enlace, imagen: 'img/ddv.jpg' });
+          localStorage.setItem('favoritos', JSON.stringify(favoritos));
+          elemento.textContent = '❤️';
+          texto.textContent = 'En favoritos';
+        } else {
+          favoritos.splice(index, 1);
+          localStorage.setItem('favoritos', JSON.stringify(favoritos));
+          elemento.textContent = '♡';
+          texto.textContent = 'Agregar a mis favoritos';
+        }
+      }
+
+
+      window.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('.favorito').forEach(div => {
+          const corazon = div.querySelector('.corazon');
+          const texto = div.querySelector('.texto-fav');
+          const nombre = corazon.dataset.nombre;
+
+          if (!nombre || !texto) return;
+
+          const favoritos = JSON.parse(localStorage.getItem('favoritos')) || [];
+          const esta = favoritos.some(f => f.nombre === nombre);
+
+          if (esta) {
+            corazon.textContent = '❤️';
+            texto.textContent = 'En favoritos';
+          } else {
+            corazon.textContent = '♡';
+            texto.textContent = 'Agregar a mis favoritos';
+          }
+        });
+      });
+    </script>
+    </div>
+  </article>
+
+</body>
+</html>

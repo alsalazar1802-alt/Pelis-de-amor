@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Comedias Romanticas</title>
+  <style>
+  body {
+    font-family: 'Georgia', serif;
+    background:pink;
+    margin: 0;
+    padding: 10px 20px;
+    text-align: center;
+    color: #6b1c1c;
+  }
+
+  @font-face {
+    font-family: 'valentin';
+    src: url('fonts/valentin.ttf') format('truetype');
+  }
+
+  @font-face {
+    font-family: 'martin';
+    src: url('fonts/martin.otf') format('truetype');
+  }
+
+  h1 {
+    font-size: 90px;
+    color: #b02e2e;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+    font-family: 'valentin';
+  }
+
+  a {
+    text-decoration: none;
+    font-size: 10px;
+    color: #6b1c1c;
+    font-weight: bold;
+    transition: color 0.3s ease;
+    font-family: 'martin';
+  }
+
+  a:hover {
+    color: #b02e2e;
+  }
+
+  .volver {
+    display: inline-block;
+    margin: 10px 0 30px;
+    font-size: 18px;
+    background-color: #f9d5d5;
+    padding: 8px 18px;
+    border-radius: 25px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+  }
+
+  .galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 35px;
+    padding: 20px;
+  }
+
+  .peli {
+    background-color: #fff0f5;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  .peli:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 14px rgba(0,0,0,0.25);
+  }
+
+  .peli img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+  }
+
+  .nombre {
+    padding: 10px;
+    font-weight: bold;
+    color: #a12d2d;
+    font-size: 18px;
+    font-family: 'martin';
+  }
+  </style>
+</head>
+<body>
+
+  <h1>Comedias Romanticas</h1>
+
+  <a href="index.html" class="volver">Volver al inicio</a>
+
+  <div class="galeria">
+    <div class="peli">
+      <a href="techo.html">
+        <img src="img/bemt.jpg" alt="Bajo el mismo techo">
+      </a>
+      <div class="nombre">Bajo el mismo techo</div>
+    </div>
+    <div class="peli">
+      <a href="vegas.html">
+        <img src="img/ldaelv.jpg" alt="Locura de amor en Las Vegas">
+      </a>
+      <div class="nombre">Locura de amor en Las Vegas</div>
+    </div>
+    <div class="peli">
+      <a href="propuesta.html">
+        <img src="img/lp.jpg" alt="La propuesta">
+      </a>
+      <div class="nombre">La propuesta</div>
+    </div>
+    <div class="peli">
+      <a href="monte.html">
+        <img src="img/mc.jpg" alt="Monte Carlo">
+      </a>
+      <div class="nombre">Monte Carlo</div>
+    </div>
+    <div class="peli">
+      <a href="novia.html">
+        <img src="img/qraln.jpg" alt="Quiero robarme a la novia">
+      </a>
+      <div class="nombre">Quiero robarme a la novia</div>
+    </div>
+  </div>
+  <div class="galeria">
+    <div class="peli">
+      <a href="primeravez.html">
+        <img src="img/csflpv.jpg" alt="Como si fuera la primera vez">
+      </a>
+      <div class="nombre">Como si fuera la primera vez</div>
+    </div>
+    <div class="peli">
+      <a href="bisiesto.html">
+        <img src="img/tuem.jpg" alt="Tienes Un E-mail">
+      </a>
+      <div class="nombre">Tienes Un E-mail</div>
+    </div>
+    <div class="peli">
+      <a href="princesa.html">
+        <img src="img/ddlp.jpg" alt="Diario de la princesa 2">
+      </a>
+      <div class="nombre">Diario de la princesa 2</div>
+    </div>
+    <div class="peli">
+      <a href="descanso.html">
+        <img src="img/ed.jpg" alt="El descanso">
+      </a>
+      <div class="nombre">El descanso</div>
+    </div>
+    <div class="peli">
+      <a href="contigo.html">
+        <img src="img/ctmc.jpg" alt="Con todos menos contigo">
+      </a>
+      <div class="nombre">Con todos menos contigo</div>
+    </div>
+  </div>
+
+</body>
+</html>
